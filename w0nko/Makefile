@@ -1,10 +1,10 @@
 # $NetBSD: Makefile,v 1.37 2015/06/24 13:22:00 tm Exp $
 #
 
-DISTNAME=	w0nko-u2.10.12.10-snircd-1.3.4a-w0nko-17.7
-PKGNAME=	w0nko-17.7
+DISTNAME=	w0nko-u2.10.12.10+snircd-1.3.4a+w0nko-26.12.5
+PKGNAME=	w0nko-26.12.5
 CATEGORIES=	chat
-MASTER_SITES=	-https://github.com/wiedi/w0nko/archive/u2.10.12.10+snircd-1.3.4a+w0nko-17.7.zip
+MASTER_SITES=	-https://github.com/wiedi/w0nko/archive/u2.10.12.10+snircd-1.3.4a+w0nko-26.12.5.zip
 EXTRACT_SUFX=	.zip
 
 MAINTAINER=	sw@core.io
@@ -25,7 +25,6 @@ CONFIGURE_ARGS+=	--with-mode=555
 CONFIGURE_ARGS+=	--with-owner=0
 CONFIGURE_ARGS+=	--with-group=0
 CONFIGURE_ARGS+=	--with-symlink=no
-CONFIGURE_ARGS+=	--disable-devpoll
 
 PKG_SYSCONFSUBDIR=	ircd
 

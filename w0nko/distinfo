@@ -1,6 +1,5 @@
 $NetBSD: distinfo,v 1.13 2008/03/24 18:40:19 adrianp Exp $
 
-SHA1 (w0nko-u2.10.12.10-snircd-1.3.4a-w0nko-17.7.zip) = 6fa93432b65961b2d00deefe6ae52941381cef80
-RMD160 (w0nko-u2.10.12.10-snircd-1.3.4a-w0nko-17.7.zip) = d29bf810f8ba6d8c008b289ce4c692af00aee360
-SHA512 (w0nko-u2.10.12.10-snircd-1.3.4a-w0nko-17.7.zip) = cba375bef7e151060770b416277732f744629bc350dcad9b50c4f0877884d50b31f047054d9cfaafa9afea72e74d0333b1e4cd552c9a7473a0818b434e3e08f6
-Size (w0nko-u2.10.12.10-snircd-1.3.4a-w0nko-17.7.zip) = 1710065 bytes
+BLAKE2s (w0nko-u2.10.12.10+snircd-1.3.4a+w0nko-26.12.5.zip) = ff8b9b807161973fade7ade4876cf35e213ac3d902cab91342fa5459d0813ce7
+SHA512 (w0nko-u2.10.12.10+snircd-1.3.4a+w0nko-26.12.5.zip) = 531e70e6cf8d65b533294c613b36bbd1d7e22e440f05b71c47f74357861ea88993b70860a6f949ebfeb926823f53c9bf7ae0f2d485a1aa693a8c49fca6911729
+Size (w0nko-u2.10.12.10+snircd-1.3.4a+w0nko-26.12.5.zip) = 1720997 bytes
